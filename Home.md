@@ -5,11 +5,11 @@
 В качестве фреймворка и туториала был использован "Wiki Resume":https://github.com/volodymyr-kushnir/volodymyrkushnir.com/wiki/R%C3%A9sum%C3%A9
 ### Разметка имеет один блок <head>, в котором указаны ссылки на базовый файл с оформлением
 ```html
-<link rel="stylesheet" href="https://volodymyrkushnir.com/assets/stylesheets/base.css">
+     <link rel="stylesheet" href="https://volodymyrkushnir.com/assets/stylesheets/base.css">
 ```
 так же дополнительный css, в котором описан блок изображения корги и некоторые изменения стиля страницы
 ```html 
-<link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="style.css">
 ```
  метатег с кодировкой и установкой вида окна в браузере
 ```html
